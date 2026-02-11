@@ -1,0 +1,2 @@
+wwwroot\script.js
+wwwroot\style.css

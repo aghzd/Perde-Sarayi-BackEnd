@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Perde-Sarayi-BackEnd/1.0.0": {
+        "runtime": {
+          "Perde-Sarayi-BackEnd.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Perde-Sarayi-BackEnd/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,170 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pərdə Sarayı — Premium Pərdə Mağazası</title>
+    <meta name="description"
+          content="Pərdə Sarayı — Bakıda premium keyfiyyətli pərdələr, lüks dizayn və fərdi ölçü sifarişi. Evinizi zərifliklə bəzəyin." />
+    <link rel="stylesheet" href="~/style.css" />
+    <link rel="icon"
+          href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪟</text></svg>" />
+</head>
+
+<body class="no-scroll">
+
+    <!-- ============================================
+         CURTAIN OPENING ANIMATION
+         ============================================ -->
+    <div class="curtain-overlay" id="curtainOverlay">
+        <!-- Golden glow behind -->
+        <div class="curtain-glow"></div>
+
+        <!-- Left Curtain -->
+        <div class="curtain-left">
+            <div class="curtain-fabric"></div>
+            <div class="curtain-tassel"></div>
+        </div>
+
+        <!-- Right Curtain -->
+        <div class="curtain-right">
+            <div class="curtain-fabric"></div>
+            <div class="curtain-tassel"></div>
+        </div>
+
+        <!-- Top Valance -->
+        <div class="curtain-valance"></div>
+
+        <!-- Shimmer particles -->
+        <div class="curtain-particles" id="curtainParticles"></div>
+
+
+    </div>
+
+    <!-- ============================================
+      HEADER / NAVIGATION
+      ============================================ -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 8C5 8 10 28 20 28C30 28 35 8 35 8" stroke="#C5A059" stroke-width="2" stroke-linecap="round" />
+                        <path d="M5 8C5 8 12 22 20 22C28 22 35 8 35 8" stroke="#C5A059" stroke-width="1.5" stroke-linecap="round"
+                              opacity="0.5" />
+                        <line x1="5" y1="6" x2="35" y2="6" stroke="#C5A059" stroke-width="2.5" stroke-linecap="round" />
+                        <circle cx="5" cy="6" r="2" fill="#C5A059" />
+                        <circle cx="35" cy="6" r="2" fill="#C5A059" />
+                        <path d="M8 8V32" stroke="#C5A059" stroke-width="1" opacity="0.4" />
+                        <path d="M14 8V30" stroke="#C5A059" stroke-width="1" opacity="0.3" />
+                        <path d="M20 8V28" stroke="#C5A059" stroke-width="1" opacity="0.3" />
+                        <path d="M26 8V30" stroke="#C5A059" stroke-width="1" opacity="0.3" />
+                        <path d="M32 8V32" stroke="#C5A059" stroke-width="1" opacity="0.4" />
+                    </svg>
+                </div>
+                <div class="logo-text">PƏRDƏ <span>SARAYI</span></div>
+            </a>
+
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Ana Səhifə</a></li>
+                    <li><a href="#products">Məhsullar</a></li>
+                    <li><a href="#about">Haqqımızda</a></li>
+                    <li><a href="#services">Xidmətlər</a></li>
+                    <li><a href="#order">Sifariş</a></li>
+                    <li><a href="#contact">Əlaqə</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Menyu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+
+
+            @RenderBody()
+    <!-- ============================================
+     FOOTER
+     ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo-text">PƏRDƏ <span>SARAYI</span></div>
+                    <p>
+                        Premium keyfiyyətli pərdə və ev tekstili. 2010-cu ildən bəri evinizə zəriflik gətiririk.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Keçidlər</h4>
+                    <ul>
+                        <li><a href="#home">Ana Səhifə</a></li>
+                        <li><a href="#products">Məhsullar</a></li>
+                        <li><a href="#about">Haqqımızda</a></li>
+                        <li><a href="#services">Xidmətlər</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Xidmətlər</h4>
+                    <ul>
+                        <li><a href="#order">Fərdi Sifariş</a></li>
+                        <li><a href="#services">Dizayn Məsləhəti</a></li>
+                        <li><a href="#services">Quraşdırma</a></li>
+                        <li><a href="#services">Pulsuz Ölçü</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Əlaqə</h4>
+                    <ul>
+                        <li><a href="tel:+994123456789">+994 12 345 67 89</a></li>
+                        <li><a href="mailto:info@perdesarayi.az">info@perdesarayi.az</a></li>
+                        <li><a href="#contact">Bakı, Nizami küç. 45</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Pərdə Sarayı. Bütün hüquqlar qorunur.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="~/script.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+@* @await RenderSectionAsync("Scripts", required: false) *@
