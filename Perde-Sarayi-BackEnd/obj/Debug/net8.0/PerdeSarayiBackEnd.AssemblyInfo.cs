@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PerdeSarayiBackEnd")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8eb1cf58d0924c60c83c1914e83d4eeeb812bc92")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e319f0c027cfa50ebc0c15428f8647cf80e65d9")]
 [assembly: System.Reflection.AssemblyProductAttribute("PerdeSarayiBackEnd")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PerdeSarayiBackEnd")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

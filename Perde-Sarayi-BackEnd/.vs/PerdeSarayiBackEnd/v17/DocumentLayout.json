@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|c:\\users\\user\\desktop\\projects\\perde-sarayi-backend\\perde-sarayi-backend\\viewmodels\\product\\productcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|solutionrelative:viewmodels\\product\\productcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|c:\\users\\user\\desktop\\projects\\perde-sarayi-backend\\perde-sarayi-backend\\viewmodels\\product\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|solutionrelative:viewmodels\\product\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|c:\\users\\user\\desktop\\projects\\perde-sarayi-backend\\perde-sarayi-backend\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|c:\\users\\user\\desktop\\projects\\perde-sarayi-backend\\perde-sarayi-backend\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|solutionrelative:areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|c:\\users\\user\\desktop\\projects\\perde-sarayi-backend\\perde-sarayi-backend\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|solutionrelative:areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|c:\\users\\user\\desktop\\projects\\perde-sarayi-backend\\perde-sarayi-backend\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|solutionrelative:areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0FA9CC44-4876-44EF-A56C-0C8C256717A3}|PerdeSarayiBackEnd.csproj|c:\\users\\user\\desktop\\projects\\perde-sarayi-backend\\perde-sarayi-backend\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,59 +30,71 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ProductCreateVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\ViewModels\\Product\\ProductCreateVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\Product\\ProductCreateVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\ViewModels\\Product\\ProductCreateVM.cs",
-              "RelativeToolTip": "ViewModels\\Product\\ProductCreateVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T18:34:55.417Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ProductVM.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\ViewModels\\Product\\ProductVM.cs",
-              "RelativeDocumentMoniker": "ViewModels\\Product\\ProductVM.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\ViewModels\\Product\\ProductVM.cs",
-              "RelativeToolTip": "ViewModels\\Product\\ProductVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T18:33:20.292Z",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T09:50:30.558Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T13:27:43.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAzwA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T13:11:28.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "ProductService.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\Services\\ProductService.cs",
               "RelativeDocumentMoniker": "Services\\ProductService.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\Services\\ProductService.cs",
               "RelativeToolTip": "Services\\ProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwBQAAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-13T18:22:48.011Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "IProductService.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\Services\\Interfaces\\IProductService.cs",
               "RelativeDocumentMoniker": "Services\\Interfaces\\IProductService.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\Projects\\Perde-Sarayi-BackEnd\\Perde-Sarayi-BackEnd\\Services\\Interfaces\\IProductService.cs",
               "RelativeToolTip": "Services\\Interfaces\\IProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T18:22:37.828Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T18:22:37.828Z"
             }
           ]
         }
