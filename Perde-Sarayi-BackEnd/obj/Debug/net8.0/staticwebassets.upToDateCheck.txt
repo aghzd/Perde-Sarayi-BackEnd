@@ -6,6 +6,7 @@ wwwroot\Admin\img\undraw_profile_1.svg
 wwwroot\Admin\img\undraw_profile_2.svg
 wwwroot\Admin\img\undraw_profile_3.svg
 wwwroot\Admin\img\undraw_rocket.svg
+wwwroot\Admin\js\admin.js
 wwwroot\Admin\js\demo\chart-area-demo.js
 wwwroot\Admin\js\demo\chart-bar-demo.js
 wwwroot\Admin\js\demo\chart-pie-demo.js
@@ -1854,6 +1855,6 @@ wwwroot\Admin\vendor\jquery\jquery.slim.js
 wwwroot\Admin\vendor\jquery\jquery.slim.min.js
 wwwroot\Admin\vendor\jquery\jquery.slim.min.map
 wwwroot\img\1f1c9c99-f416-478d-b159-4eb3fc7155b1_best-product-4.jpg
-wwwroot\img\b5258ef9-5ef9-4a44-b143-b46ed366de3c_Microsoft.AspNetCore.Http.FormFile
+wwwroot\img\5530fbb0-9dcd-4482-a158-ea44b200ed22_best-product-2.jpg
 wwwroot\script.js
 wwwroot\style.css

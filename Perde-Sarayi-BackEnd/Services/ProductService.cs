@@ -35,6 +35,21 @@ namespace Perde_Sarayi_BackEnd.Services
             await _context.SaveChangesAsync();
         }
 
+        public async Task DeleteAsync(Product product)
+        {
+
+            string folderPath = Path.Combine(_env.WebRootPath, "img");
+
+            string imagePath = Path.Combine(folderPath, product.Image);
+            if (System.IO.File.Exists(imagePath))
+            {
+                System.IO.File.Delete(imagePath);
+            }
+
+            _context.Remove(product);
+            await _context.SaveChangesAsync();
+        }
+
         public async Task<IEnumerable<ProductVM>> GetAllAsync()
         {
             var products = await _context.Products.ToListAsync();
@@ -49,5 +64,12 @@ namespace Perde_Sarayi_BackEnd.Services
 
             return result;
         }
+
+        public async Task<Product> GetByIdAsync(int id)
+        {
+            var product = await _context.Products.FindAsync(id);
+            return product;
+        }
+
     }
 }

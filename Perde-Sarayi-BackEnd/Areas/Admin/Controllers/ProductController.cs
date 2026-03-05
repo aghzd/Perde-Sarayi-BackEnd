@@ -11,7 +11,7 @@ namespace Perde_Sarayi_BackEnd.Areas.Admin.Controllers
         private readonly IProductService _productService;
         public ProductController(IProductService productService)
         {
-            _productService = productService;   
+            _productService = productService;
         }
         public async Task<IActionResult> Index()
         {
@@ -29,7 +29,7 @@ namespace Perde_Sarayi_BackEnd.Areas.Admin.Controllers
         [HttpPost]
         public async Task<IActionResult> Create(ProductCreateVM model)
         {
-            if(!ModelState.IsValid)
+            if (!ModelState.IsValid)
             {
                 return View();
             }
@@ -37,8 +37,20 @@ namespace Perde_Sarayi_BackEnd.Areas.Admin.Controllers
             return RedirectToAction(nameof(Index));
         }
 
+        [HttpPost]
+        public async Task<IActionResult> Delete(int id)
+        {
+            var product = await _productService.GetByIdAsync(id);
+            await _productService.DeleteAsync(product);
+            return RedirectToAction(nameof(Index));
+        }
 
-
+        [HttpGet]
+        public async Task<IActionResult> Detail(int id)
+        {
+            var product = await _productService.GetByIdAsync(id);
+            return View(product);
+        }
 
     }
 }
