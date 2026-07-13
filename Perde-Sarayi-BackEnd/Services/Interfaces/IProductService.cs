@@ -9,5 +9,6 @@ namespace Perde_Sarayi_BackEnd.Services.Interfaces
         Task CreateAsync(ProductCreateVM request);
         Task<Product> GetByIdAsync(int id);
         Task DeleteAsync(Product product);
+        Task EditAsync(Product product,ProductEditVM request);
     }
 }

@@ -50,6 +50,43 @@ namespace Perde_Sarayi_BackEnd.Services
             await _context.SaveChangesAsync();
         }
 
+        public async Task EditAsync(Product product, ProductEditVM request)
+        {
+            product.Name = request.Name;
+            product.Description = request.Description;
+            product.Price = request.Price;
+            string oldImageFileName = product.Image;
+            if(request.EditImage != null && request.EditImage.Length > 0)
+            {
+                string originalFileName = Path.GetFileName(request.EditImage.FileName);
+                string fileName = Guid.NewGuid() + "_" + originalFileName;
+
+                string folderPath = Path.Combine(_env.WebRootPath, "img");
+                if (!Directory.Exists(folderPath))
+                {
+                    Directory.CreateDirectory(folderPath);
+                }
+
+                string filePath = Path.Combine(folderPath, fileName);
+                using FileStream stream = new(filePath, FileMode.Create);
+                await request.EditImage.CopyToAsync(stream);
+
+                product.Image = fileName;
+
+                if (!string.IsNullOrEmpty(oldImageFileName))
+                {
+                    string oldPath = Path.Combine(folderPath, oldImageFileName);
+                    if (System.IO.File.Exists(oldPath))
+                    {
+                        System.IO.File.Delete(oldPath);
+                    }
+                }
+            } 
+
+            await _context.SaveChangesAsync();
+
+        }
+
         public async Task<IEnumerable<ProductVM>> GetAllAsync()
         {
             var products = await _context.Products.ToListAsync();

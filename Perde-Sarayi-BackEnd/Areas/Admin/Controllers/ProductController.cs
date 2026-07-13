@@ -52,5 +52,47 @@ namespace Perde_Sarayi_BackEnd.Areas.Admin.Controllers
             return View(product);
         }
 
+        [HttpGet]
+        public async Task<IActionResult> Edit(int id)
+        {
+            var product = await _productService.GetByIdAsync(id);
+            if (product == null) return NotFound();
+            var model = new ProductEditVM
+            {
+                Name = product.Name,
+                Description = product.Description,
+                Price = product.Price,
+                ImagePath = product.Image
+            };
+
+            return View(model);
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> Edit(int id,ProductEditVM request)
+        {
+            var product = await _productService.GetByIdAsync(id);
+            if (product == null) return NotFound();
+
+
+
+            if (request.EditImage != null)
+            {
+                if (!request.EditImage.ContentType.StartsWith("image/"))
+                {
+                    ModelState.AddModelError("EditImage", "Only image files are allowed.");
+                }
+            }
+
+            if (!ModelState.IsValid)
+            {
+                return View(request);
+            }
+
+            await _productService.EditAsync(product, request);
+            return RedirectToAction(nameof(Index));
+        }
+
+
     }
 }

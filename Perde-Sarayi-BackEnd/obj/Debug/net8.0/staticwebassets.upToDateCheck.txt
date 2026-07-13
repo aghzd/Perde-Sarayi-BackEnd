@@ -1854,7 +1854,9 @@ wwwroot\Admin\vendor\jquery\jquery.min.map
 wwwroot\Admin\vendor\jquery\jquery.slim.js
 wwwroot\Admin\vendor\jquery\jquery.slim.min.js
 wwwroot\Admin\vendor\jquery\jquery.slim.min.map
-wwwroot\img\1f1c9c99-f416-478d-b159-4eb3fc7155b1_best-product-4.jpg
-wwwroot\img\5530fbb0-9dcd-4482-a158-ea44b200ed22_best-product-2.jpg
+wwwroot\assets\img\63eb6dc2-a800-4cc9-9e87-bd3811da038c_fruite-item-1.jpg
+wwwroot\img\15d0ea5f-fe43-4ad5-8cca-6bd2fad9eacc_fruite-item-5.jpg
+wwwroot\img\52bb018d-1de3-4fa5-8c2e-43c298c9dc89_best-product-3.jpg
+wwwroot\img\5704d00b-cc64-485a-9088-e9edfa1f1c7e_best-product-4.jpg
 wwwroot\script.js
 wwwroot\style.css
